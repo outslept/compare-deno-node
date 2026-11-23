@@ -1,6 +1,6 @@
 # Deno vs Node.js: Built-in API comparison
 
-Updated Nov 16, 2026 • Node.js [v27.0.0-alpha.0.1.0](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.1.0) • Deno [v2.9.8](https://github.com/denoland/deno/releases/tag/v2.9.8)+[e7b39eb](https://github.com/denoland/deno/commit/e7b39eb) (canary, release, x86_64-unknown-linux-gnu)
+Updated Nov 23, 2026 • Node.js [v27.0.0-alpha.0.1.1](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.1.1) • Deno [v2.9.8](https://github.com/denoland/deno/releases/tag/v2.9.8)+[e7b39eb](https://github.com/denoland/deno/commit/e7b39eb) (canary, release, x86_64-unknown-linux-gnu)
 
 **Total (61):** ✅ Identical: 10 · ⚠️ Differs: 47 · ❌ Node-only: 4
 
@@ -1235,7 +1235,7 @@ Updated Nov 16, 2026 • Node.js [v27.0.0-alpha.0.1.0](https://github.com/nodejs
 - default.versions.ncrypto: "0.0.1"
 - default.versions.nghttp2: "1.71.0"
 + default.versions.nghttp2: "1.69.0"
-- default.versions.node: "27.0.0-alpha.0.1.0"
+- default.versions.node: "27.0.0-alpha.0.1.1"
 + default.versions.node: "26.5.1"
 - default.versions.openssl: "4.1.0"
 + default.versions.openssl: "3.0.7+quic"
@@ -1248,13 +1248,13 @@ Updated Nov 16, 2026 • Node.js [v27.0.0-alpha.0.1.0](https://github.com/nodejs
 + default.versions.tz: "2026b"
 - default.versions.undici: "8.12.4"
 - default.versions.uvwasi: "0.0.23"
-- default.versions.v8: "15.6.75.50-node.11"
+- default.versions.v8: "15.6.75.50-node.14"
 + default.versions.v8: "15.0.245.2-rusty"
 - default.versions.zlib: "1.3.2.1-motley-9f9f52c"
 + default.versions.zlib: "1.3.1-e00f703"
 - default.versions.zstd: "1.5.7"
 - domain: undefined
-- execPath: "/opt/hostedtoolcache/node/27.0.0-alpha.0.1.0/x64/bin/node"
+- execPath: "/opt/hostedtoolcache/node/27.0.0-alpha.0.1.1/x64/bin/node"
 + execPath: "/opt/hostedtoolcache/deno/0.0.0-e7b39ebd55c85aaf6a29290c1f5a99e2e21e09dd/x64/deno"
 - execve: [Circular]
 - exitCode: undefined
@@ -1267,8 +1267,8 @@ Updated Nov 16, 2026 • Node.js [v27.0.0-alpha.0.1.0](https://github.com/nodejs
 - initgroups: [Circular]
 - moduleLoadList: [Circular]
 - openStdin: [Circular]
-- pid: 2392
-+ pid: 2393
+- pid: 2489
++ pid: 2490
 - reallyExit: [Circular]
 - ref: [Circular]
 - release: [Circular]
@@ -1292,7 +1292,7 @@ Updated Nov 16, 2026 • Node.js [v27.0.0-alpha.0.1.0](https://github.com/nodejs
 - title: "node"
 - unref: [Circular]
 - uptime: [Circular]
-- version: "v27.0.0-alpha.0.1.0"
+- version: "v27.0.0-alpha.0.1.1"
 + version: "v26.5.1"
 ```
 </details>
@@ -7481,7 +7481,7 @@ Updated Nov 16, 2026 • Node.js [v27.0.0-alpha.0.1.0](https://github.com/nodejs
         globalPaths: <ref *26> [
             "/home/runner/.node_modules",
             "/home/runner/.node_libraries",
-            "/opt/hostedtoolcache/node/27.0.0-alpha.0.1.0/x64/lib/node"
+            "/opt/hostedtoolcache/node/27.0.0-alpha.0.1.1/x64/lib/node"
         ],
         isBuiltin: <ref *27> ƒ isBuiltin(length: 1) {},
         Module: [Circular: *19],
@@ -9652,7 +9652,7 @@ Error importing module: No such built-in module: node:vfs
     },
     arch: "x64",
     argv: <ref *27> [
-        "/opt/hostedtoolcache/node/27.0.0-alpha.0.1.0/x64/bin/node"
+        "/opt/hostedtoolcache/node/27.0.0-alpha.0.1.1/x64/bin/node"
     ],
     argv0: "node",
     availableMemory: <ref *28> ƒ availableMemory(length: 0) {},
@@ -10330,9 +10330,9 @@ Error importing module: No such built-in module: node:vfs
         [get/set] domain: undefined,
         emitWarning: <ref *55> ƒ emitWarning(length: 4) {},
         env: <ref *56>  {
-            _: "/opt/hostedtoolcache/node/27.0.0-alpha.0.1.0/x64/bin/node",
+            _: "/opt/hostedtoolcache/node/27.0.0-alpha.0.1.1/x64/bin/node",
             ACCEPT_EULA: "Y",
-            ACTIONS_ORCHESTRATION_ID: "837c1b83-13bf-4f16-b9db-5ce540c53158.comparison.__default",
+            ACTIONS_ORCHESTRATION_ID: "b0128b37-bcd2-8909-b205-6e444e58cbab.comparison.__default",
             ACTIONS_RUNNER_ACTION_ARCHIVE_CACHE: "/opt/actionarchivecache",
             ACTIONS_RUNNER_RETURN_JOB_RESULT_FOR_HOSTED: "1",
             AGENT_TOOLSDIRECTORY: "/opt/hostedtoolcache",
@@ -10363,17 +10363,17 @@ Error importing module: No such built-in module: node:vfs
             GITHUB_ACTOR: "outslept",
             GITHUB_ACTOR_ID: "135520429",
             GITHUB_API_URL: "https://api.github.com",
-            GITHUB_ARTIFACTS: "/home/runner/work/_temp/_runner_file_commands/artifacts_b634a0e6-f006-4e10-b9b6-a3b16546f6a8",
-            GITHUB_ARTIFACTS_LIST: "/home/runner/work/_temp/_runner_file_commands/artifacts_list_b634a0e6-f006-4e10-b9b6-a3b16546f6a8",
+            GITHUB_ARTIFACTS: "/home/runner/work/_temp/_runner_file_commands/artifacts_0d529c0f-8785-431c-9658-6bce0c342a1f",
+            GITHUB_ARTIFACTS_LIST: "/home/runner/work/_temp/_runner_file_commands/artifacts_list_0d529c0f-8785-431c-9658-6bce0c342a1f",
             GITHUB_BASE_REF: "",
-            GITHUB_ENV: "/home/runner/work/_temp/_runner_file_commands/set_env_b634a0e6-f006-4e10-b9b6-a3b16546f6a8",
-            GITHUB_EVENT_NAME: "workflow_dispatch",
+            GITHUB_ENV: "/home/runner/work/_temp/_runner_file_commands/set_env_0d529c0f-8785-431c-9658-6bce0c342a1f",
+            GITHUB_EVENT_NAME: "schedule",
             GITHUB_EVENT_PATH: "/home/runner/work/_temp/_github_workflow/event.json",
             GITHUB_GRAPHQL_URL: "https://api.github.com/graphql",
             GITHUB_HEAD_REF: "",
             GITHUB_JOB: "comparison",
-            GITHUB_OUTPUT: "/home/runner/work/_temp/_runner_file_commands/set_output_b634a0e6-f006-4e10-b9b6-a3b16546f6a8",
-            GITHUB_PATH: "/home/runner/work/_temp/_runner_file_commands/add_path_b634a0e6-f006-4e10-b9b6-a3b16546f6a8",
+            GITHUB_OUTPUT: "/home/runner/work/_temp/_runner_file_commands/set_output_0d529c0f-8785-431c-9658-6bce0c342a1f",
+            GITHUB_PATH: "/home/runner/work/_temp/_runner_file_commands/add_path_0d529c0f-8785-431c-9658-6bce0c342a1f",
             GITHUB_REF: "refs/heads/main",
             GITHUB_REF_NAME: "main",
             GITHUB_REF_PROTECTED: "true",
@@ -10384,16 +10384,16 @@ Error importing module: No such built-in module: node:vfs
             GITHUB_REPOSITORY_OWNER_ID: "135520429",
             GITHUB_RETENTION_DAYS: "90",
             GITHUB_RUN_ATTEMPT: "1",
-            GITHUB_RUN_ID: "43869631852",
-            GITHUB_RUN_NUMBER: "73",
+            GITHUB_RUN_ID: "45116228692",
+            GITHUB_RUN_NUMBER: "74",
             GITHUB_SERVER_URL: "https://github.com",
-            GITHUB_SHA: "1cb1f84e2fb5aa1e6856fafcd98ed3042cbe587f",
-            GITHUB_STATE: "/home/runner/work/_temp/_runner_file_commands/save_state_b634a0e6-f006-4e10-b9b6-a3b16546f6a8",
-            GITHUB_STEP_SUMMARY: "/home/runner/work/_temp/_runner_file_commands/step_summary_b634a0e6-f006-4e10-b9b6-a3b16546f6a8",
+            GITHUB_SHA: "4597a582a18721d9b7200500af59d4042f06a4ba",
+            GITHUB_STATE: "/home/runner/work/_temp/_runner_file_commands/save_state_0d529c0f-8785-431c-9658-6bce0c342a1f",
+            GITHUB_STEP_SUMMARY: "/home/runner/work/_temp/_runner_file_commands/step_summary_0d529c0f-8785-431c-9658-6bce0c342a1f",
             GITHUB_TRIGGERING_ACTOR: "outslept",
             GITHUB_WORKFLOW: "Comparison",
             GITHUB_WORKFLOW_REF: "outslept/compare-deno-node/.github/workflows/compare.yml@refs/heads/main",
-            GITHUB_WORKFLOW_SHA: "1cb1f84e2fb5aa1e6856fafcd98ed3042cbe587f",
+            GITHUB_WORKFLOW_SHA: "4597a582a18721d9b7200500af59d4042f06a4ba",
             GITHUB_WORKSPACE: "/home/runner/work/compare-deno-node/compare-deno-node",
             GOROOT_1_24_X64: "/opt/hostedtoolcache/go/1.24.13/x64",
             GOROOT_1_25_X64: "/opt/hostedtoolcache/go/1.25.14/x64",
@@ -10404,14 +10404,14 @@ Error importing module: No such built-in module: node:vfs
             HOMEBREW_CLEANUP_PERIODIC_FULL_DAYS: "3650",
             HOMEBREW_NO_AUTO_UPDATE: "1",
             ImageOS: "ubuntu26",
-            ImageVersion: "20261111.82.6",
-            INVOCATION_ID: "277e1f14af1049b2970bc7313e7cd426",
+            ImageVersion: "20261116.88.1",
+            INVOCATION_ID: "1c7c7148b90c4369bb695bf863ac30d8",
             JAVA_HOME: "/usr/lib/jvm/temurin-25-jdk-amd64",
             JAVA_HOME_11_X64: "/usr/lib/jvm/temurin-11-jdk-amd64",
             JAVA_HOME_17_X64: "/usr/lib/jvm/temurin-17-jdk-amd64",
             JAVA_HOME_21_X64: "/usr/lib/jvm/temurin-21-jdk-amd64",
             JAVA_HOME_25_X64: "/usr/lib/jvm/temurin-25-jdk-amd64",
-            JOURNAL_STREAM: "10:18706",
+            JOURNAL_STREAM: "10:19703",
             LANG: "C.UTF-8",
             LOGNAME: "runner",
             MEMORY_PRESSURE_WATCH: "/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure",
@@ -10425,17 +10425,17 @@ Error importing module: No such built-in module: node:vfs
             PWD: "/home/runner/work/compare-deno-node/compare-deno-node",
             RUNNER_ARCH: "X64",
             RUNNER_ENVIRONMENT: "github-hosted",
-            RUNNER_NAME: "GitHub Actions 1000004609",
+            RUNNER_NAME: "GitHub Actions 1000004780",
             RUNNER_OS: "Linux",
             RUNNER_TEMP: "/home/runner/work/_temp",
             RUNNER_TOOL_CACHE: "/opt/hostedtoolcache",
-            RUNNER_TRACKING_ID: "github_9aceb7e9-2860-49a0-ba63-c7801889ccbf",
+            RUNNER_TRACKING_ID: "github_26c2b850-8dee-4286-b25f-166ac0996afa",
             RUNNER_WORKSPACE: "/home/runner/work/compare-deno-node",
             SELENIUM_JAR_PATH: "/usr/share/java/selenium-server.jar",
             SHELL: "/bin/bash",
             SHLVL: "1",
             SWIFT_PATH: "/usr/share/swift/usr/bin",
-            SYSTEMD_EXEC_PID: "1942",
+            SYSTEMD_EXEC_PID: "2134",
             USE_BAZEL_FALLBACK_VERSION: "silent:",
             USER: "runner",
             VCPKG_INSTALLATION_ROOT: "/usr/local/share/vcpkg",
@@ -10447,7 +10447,7 @@ Error importing module: No such built-in module: node:vfs
             "-e",
             "(async function probe(modules) {\n  const pad = \"    \";\n  const inspect = (val, indent = \"\", cache = …"
         ],
-        execPath: "/opt/hostedtoolcache/node/27.0.0-alpha.0.1.0/x64/bin/node",
+        execPath: "/opt/hostedtoolcache/node/27.0.0-alpha.0.1.1/x64/bin/node",
         execve: <ref *58> ƒ execve(length: 1) {},
         exit: <ref *59> ƒ exit(length: 1) {},
         [get/set] exitCode: undefined,
@@ -10836,15 +10836,15 @@ Error importing module: No such built-in module: node:vfs
         ],
         nextTick: <ref *81> ƒ nextTick(length: 1) {},
         openStdin: <ref *82> ƒ (length: 0) {},
-        pid: 2392,
+        pid: 2489,
         platform: "linux",
-        ppid: 2385,
+        ppid: 2482,
         reallyExit: <ref *83> ƒ reallyExit(length: 0) {},
         ref: <ref *84> ƒ ref(length: 1) {},
         release: <ref *85> {
-            headersUrl: "https://nodejs.org/download/release/v27.0.0-alpha.0.1.0/node-v27.0.0-alpha.0.1.0-headers.tar.gz",
+            headersUrl: "https://nodejs.org/download/release/v27.0.0-alpha.0.1.1/node-v27.0.0-alpha.0.1.1-headers.tar.gz",
             name: "node",
-            sourceUrl: "https://nodejs.org/download/release/v27.0.0-alpha.0.1.0/node-v27.0.0-alpha.0.1.0.tar.gz"
+            sourceUrl: "https://nodejs.org/download/release/v27.0.0-alpha.0.1.1/node-v27.0.0-alpha.0.1.1.tar.gz"
         },
         [get] report: <ref *86> {
             [get/set] compact: false,
@@ -11085,7 +11085,7 @@ Error importing module: No such built-in module: node:vfs
         umask: <ref *126> ƒ wrappedUmask(length: 1) {},
         unref: <ref *127> ƒ unref(length: 1) {},
         uptime: <ref *128> ƒ uptime(length: 0) {},
-        version: "v27.0.0-alpha.0.1.0",
+        version: "v27.0.0-alpha.0.1.1",
         versions: <ref *129> {
             acorn: "8.19.0",
             ada: "4.0.0",
@@ -11105,7 +11105,7 @@ Error importing module: No such built-in module: node:vfs
             nghttp2: "1.71.0",
             nghttp3: "",
             ngtcp2: "",
-            node: "27.0.0-alpha.0.1.0",
+            node: "27.0.0-alpha.0.1.1",
             openssl: "4.1.0",
             simdjson: "5.1.1",
             simdutf: "7.7.0",
@@ -11115,7 +11115,7 @@ Error importing module: No such built-in module: node:vfs
             unicode: "17.0",
             uv: "1.52.1",
             uvwasi: "0.0.23",
-            v8: "15.6.75.50-node.11",
+            v8: "15.6.75.50-node.14",
             zlib: "1.3.2.1-motley-9f9f52c",
             zstd: "1.5.7"
         }
@@ -11125,7 +11125,7 @@ Error importing module: No such built-in module: node:vfs
     emitWarning: [Circular: *55],
     env: [Circular: *56],
     execArgv: [Circular: *57],
-    execPath: "/opt/hostedtoolcache/node/27.0.0-alpha.0.1.0/x64/bin/node",
+    execPath: "/opt/hostedtoolcache/node/27.0.0-alpha.0.1.1/x64/bin/node",
     execve: [Circular: *58],
     exit: [Circular: *59],
     exitCode: undefined,
@@ -11147,9 +11147,9 @@ Error importing module: No such built-in module: node:vfs
     moduleLoadList: [Circular: *80],
     nextTick: [Circular: *81],
     openStdin: [Circular: *82],
-    pid: 2392,
+    pid: 2489,
     platform: "linux",
-    ppid: 2385,
+    ppid: 2482,
     reallyExit: [Circular: *83],
     ref: [Circular: *84],
     release: [Circular: *85],
@@ -11171,7 +11171,7 @@ Error importing module: No such built-in module: node:vfs
     umask: [Circular: *126],
     unref: [Circular: *127],
     uptime: [Circular: *128],
-    version: "v27.0.0-alpha.0.1.0",
+    version: "v27.0.0-alpha.0.1.1",
     versions: [Circular: *129]
 }
 ```
@@ -11388,9 +11388,9 @@ Error importing module: No such built-in module: node:vfs
         dlopen: <ref *29> ƒ dlopen(length: 3) {},
         emitWarning: <ref *30> ƒ emitWarning(length: 4) {},
         env: <ref *31> {
-            _: "/opt/hostedtoolcache/node/27.0.0-alpha.0.1.0/x64/bin/node",
+            _: "/opt/hostedtoolcache/node/27.0.0-alpha.0.1.1/x64/bin/node",
             ACCEPT_EULA: "Y",
-            ACTIONS_ORCHESTRATION_ID: "837c1b83-13bf-4f16-b9db-5ce540c53158.comparison.__default",
+            ACTIONS_ORCHESTRATION_ID: "b0128b37-bcd2-8909-b205-6e444e58cbab.comparison.__default",
             ACTIONS_RUNNER_ACTION_ARCHIVE_CACHE: "/opt/actionarchivecache",
             ACTIONS_RUNNER_RETURN_JOB_RESULT_FOR_HOSTED: "1",
             AGENT_TOOLSDIRECTORY: "/opt/hostedtoolcache",
@@ -11421,17 +11421,17 @@ Error importing module: No such built-in module: node:vfs
             GITHUB_ACTOR: "outslept",
             GITHUB_ACTOR_ID: "135520429",
             GITHUB_API_URL: "https://api.github.com",
-            GITHUB_ARTIFACTS: "/home/runner/work/_temp/_runner_file_commands/artifacts_b634a0e6-f006-4e10-b9b6-a3b16546f6a8",
-            GITHUB_ARTIFACTS_LIST: "/home/runner/work/_temp/_runner_file_commands/artifacts_list_b634a0e6-f006-4e10-b9b6-a3b16546f6a8",
+            GITHUB_ARTIFACTS: "/home/runner/work/_temp/_runner_file_commands/artifacts_0d529c0f-8785-431c-9658-6bce0c342a1f",
+            GITHUB_ARTIFACTS_LIST: "/home/runner/work/_temp/_runner_file_commands/artifacts_list_0d529c0f-8785-431c-9658-6bce0c342a1f",
             GITHUB_BASE_REF: "",
-            GITHUB_ENV: "/home/runner/work/_temp/_runner_file_commands/set_env_b634a0e6-f006-4e10-b9b6-a3b16546f6a8",
-            GITHUB_EVENT_NAME: "workflow_dispatch",
+            GITHUB_ENV: "/home/runner/work/_temp/_runner_file_commands/set_env_0d529c0f-8785-431c-9658-6bce0c342a1f",
+            GITHUB_EVENT_NAME: "schedule",
             GITHUB_EVENT_PATH: "/home/runner/work/_temp/_github_workflow/event.json",
             GITHUB_GRAPHQL_URL: "https://api.github.com/graphql",
             GITHUB_HEAD_REF: "",
             GITHUB_JOB: "comparison",
-            GITHUB_OUTPUT: "/home/runner/work/_temp/_runner_file_commands/set_output_b634a0e6-f006-4e10-b9b6-a3b16546f6a8",
-            GITHUB_PATH: "/home/runner/work/_temp/_runner_file_commands/add_path_b634a0e6-f006-4e10-b9b6-a3b16546f6a8",
+            GITHUB_OUTPUT: "/home/runner/work/_temp/_runner_file_commands/set_output_0d529c0f-8785-431c-9658-6bce0c342a1f",
+            GITHUB_PATH: "/home/runner/work/_temp/_runner_file_commands/add_path_0d529c0f-8785-431c-9658-6bce0c342a1f",
             GITHUB_REF: "refs/heads/main",
             GITHUB_REF_NAME: "main",
             GITHUB_REF_PROTECTED: "true",
@@ -11442,16 +11442,16 @@ Error importing module: No such built-in module: node:vfs
             GITHUB_REPOSITORY_OWNER_ID: "135520429",
             GITHUB_RETENTION_DAYS: "90",
             GITHUB_RUN_ATTEMPT: "1",
-            GITHUB_RUN_ID: "43869631852",
-            GITHUB_RUN_NUMBER: "73",
+            GITHUB_RUN_ID: "45116228692",
+            GITHUB_RUN_NUMBER: "74",
             GITHUB_SERVER_URL: "https://github.com",
-            GITHUB_SHA: "1cb1f84e2fb5aa1e6856fafcd98ed3042cbe587f",
-            GITHUB_STATE: "/home/runner/work/_temp/_runner_file_commands/save_state_b634a0e6-f006-4e10-b9b6-a3b16546f6a8",
-            GITHUB_STEP_SUMMARY: "/home/runner/work/_temp/_runner_file_commands/step_summary_b634a0e6-f006-4e10-b9b6-a3b16546f6a8",
+            GITHUB_SHA: "4597a582a18721d9b7200500af59d4042f06a4ba",
+            GITHUB_STATE: "/home/runner/work/_temp/_runner_file_commands/save_state_0d529c0f-8785-431c-9658-6bce0c342a1f",
+            GITHUB_STEP_SUMMARY: "/home/runner/work/_temp/_runner_file_commands/step_summary_0d529c0f-8785-431c-9658-6bce0c342a1f",
             GITHUB_TRIGGERING_ACTOR: "outslept",
             GITHUB_WORKFLOW: "Comparison",
             GITHUB_WORKFLOW_REF: "outslept/compare-deno-node/.github/workflows/compare.yml@refs/heads/main",
-            GITHUB_WORKFLOW_SHA: "1cb1f84e2fb5aa1e6856fafcd98ed3042cbe587f",
+            GITHUB_WORKFLOW_SHA: "4597a582a18721d9b7200500af59d4042f06a4ba",
             GITHUB_WORKSPACE: "/home/runner/work/compare-deno-node/compare-deno-node",
             GOROOT_1_24_X64: "/opt/hostedtoolcache/go/1.24.13/x64",
             GOROOT_1_25_X64: "/opt/hostedtoolcache/go/1.25.14/x64",
@@ -11462,14 +11462,14 @@ Error importing module: No such built-in module: node:vfs
             HOMEBREW_CLEANUP_PERIODIC_FULL_DAYS: "3650",
             HOMEBREW_NO_AUTO_UPDATE: "1",
             ImageOS: "ubuntu26",
-            ImageVersion: "20261111.82.6",
-            INVOCATION_ID: "277e1f14af1049b2970bc7313e7cd426",
+            ImageVersion: "20261116.88.1",
+            INVOCATION_ID: "1c7c7148b90c4369bb695bf863ac30d8",
             JAVA_HOME: "/usr/lib/jvm/temurin-25-jdk-amd64",
             JAVA_HOME_11_X64: "/usr/lib/jvm/temurin-11-jdk-amd64",
             JAVA_HOME_17_X64: "/usr/lib/jvm/temurin-17-jdk-amd64",
             JAVA_HOME_21_X64: "/usr/lib/jvm/temurin-21-jdk-amd64",
             JAVA_HOME_25_X64: "/usr/lib/jvm/temurin-25-jdk-amd64",
-            JOURNAL_STREAM: "10:18706",
+            JOURNAL_STREAM: "10:19703",
             LANG: "C.UTF-8",
             LOGNAME: "runner",
             MEMORY_PRESSURE_WATCH: "/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure",
@@ -11483,17 +11483,17 @@ Error importing module: No such built-in module: node:vfs
             PWD: "/home/runner/work/compare-deno-node/compare-deno-node",
             RUNNER_ARCH: "X64",
             RUNNER_ENVIRONMENT: "github-hosted",
-            RUNNER_NAME: "GitHub Actions 1000004609",
+            RUNNER_NAME: "GitHub Actions 1000004780",
             RUNNER_OS: "Linux",
             RUNNER_TEMP: "/home/runner/work/_temp",
             RUNNER_TOOL_CACHE: "/opt/hostedtoolcache",
-            RUNNER_TRACKING_ID: "github_9aceb7e9-2860-49a0-ba63-c7801889ccbf",
+            RUNNER_TRACKING_ID: "github_26c2b850-8dee-4286-b25f-166ac0996afa",
             RUNNER_WORKSPACE: "/home/runner/work/compare-deno-node",
             SELENIUM_JAR_PATH: "/usr/share/java/selenium-server.jar",
             SHELL: "/bin/bash",
             SHLVL: "1",
             SWIFT_PATH: "/usr/share/swift/usr/bin",
-            SYSTEMD_EXEC_PID: "1942",
+            SYSTEMD_EXEC_PID: "2134",
             USE_BAZEL_FALLBACK_VERSION: "silent:",
             USER: "runner",
             VCPKG_INSTALLATION_ROOT: "/usr/local/share/vcpkg",
@@ -11705,9 +11705,9 @@ Error importing module: No such built-in module: node:vfs
     loadEnvFile: [Circular: *46],
     memoryUsage: [Circular: *47],
     nextTick: [Circular: *50],
-    pid: 2393,
+    pid: 2490,
     platform: "linux",
-    ppid: 2385,
+    ppid: 2482,
     removeAllListeners: ƒ (length: 1) {},
     removeListener: ƒ (length: 2) {},
     report: {
